@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101827">
+
+    <title>A Little Surprise For You</title>
+    <link rel="icon" type="image/png" sizes="32x32" href="vidhi-favicon.png">
+    <link rel="icon" type="image/png" sizes="128x128" href="vidhi-favicon.png">
+    <meta name="description" content="A heartfelt little surprise made with care.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <audio id="backgroundMusic" loop preload="auto">
+        <source src="assets/music/mann-mera.mp3" type="audio/mpeg">
+    </audio>
+
+    <div id="musicStartScreen" class="music-start-screen">
+        <div class="music-start-content">
+            <span class="music-symbol">♫</span>
+            <h2>A Little Surprise For You</h2>
+            <p>A little music makes this moment special.</p>
+
+            <button id="enterWithMusic" class="primary-btn">
+                ENTER WITH MUSIC ♫
+            </button>
+        </div>
+    </div>
+
+    <div class="background-glow"></div>
+    <div class="stars" id="stars"></div>
+
+    <nav class="navbar">
+        <a href="#home" class="brand">A Little Surprise <span>✦</span></a>
+        <span class="nav-note">Made with care</span>
+    </nav>
+
+    <main>
+        <!-- WELCOME -->
+        <section class="section hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+                <h1>Some feelings deserve<br><span>their own little space.</span></h1>
+                <p class="hero-description">
+                    I made something special for you. Take your time,
+                    explore every little surprise, and read it whenever you feel ready.
+                </p>
+                <button class="primary-btn" id="startBtn">
+                    BEGIN YOUR SURPRISE <span>✧</span>
+                </button>
+                <p class="small-note">A small website, with a sincere message.</p>
+            </div>
+            <div class="hero-decoration">✦</div>
+        </section>
+
+        <!-- APOLOGY AND ENVELOPE -->
+        <section class="section apology-section hidden" id="apology">
+            <div class="section-heading">
+                <p class="eyebrow">A MESSAGE FROM MY HEART</p>
+                <h2>First, something <span>I want to say.</span></h2>
+                <p>There are a few words I should have said earlier.</p>
+            </div>
+
+            <div class="envelope-area">
+                <p class="envelope-label">A letter for Vidhi</p>
+
+                <div class="envelope" id="envelope" role="button" tabindex="0" aria-label="Open the letter">
+                    <div class="envelope-back"></div>
+                    <div class="envelope-letter">
+                        <span class="letter-small-title">Dear Vidhi,</span>
+                        <span class="letter-preview">A few words from my heart...</span>
+                    </div>
+                    <div class="envelope-front"></div>
+                    <div class="envelope-flap"></div>
+                    <div class="envelope-seal">V</div>
+                </div>
+
+                <p class="envelope-hint" id="envelopeHint">Tap the envelope to open your letter</p>
+            </div>
+
+            <article class="apology-letter hidden" id="letter">
+                <p class="letter-date">A NOTE FOR YOU</p>
+                <h3>Dear Vidhi,</h3>
+
+                <p>I know my decision may have hurt you, and I'm genuinely sorry for that.</p>
+
+                <p>At that time, I was confused about relationships and didn't fully understand what I wanted. I made a
+                    decision without properly explaining my feelings.</p>
+
+                <p>I understand that my words may have hurt you, and I never wanted you to feel that your feelings
+                    didn't matter.</p>
+
+                <p>You are a special person, and I truly respect your emotions.</p>
+
+                <p>I don't expect everything to become normal instantly. I just want an opportunity to talk honestly and
+                    understand each other.</p>
+
+                <p>This time, I want to be clear about my feelings and give us a genuine chance, if you want that too.
+                </p>
+
+                <p>I'm genuinely sorry, Vidhi. ❤️</p>
+
+                <p class="letter-signature">With sincerity,<br><span>Someone who wants to be honest with you.</span></p>
+            </article>
+
+            <button class="primary-btn hidden next-btn" id="memoriesBtn">
+                CONTINUE <span>✧</span>
+            </button>
+        </section>
+
+        <!-- SPECIAL MESSAGES -->
+        <section class="section special-section hidden" id="special">
+            <div class="section-heading">
+                <p class="eyebrow">A FEW LITTLE THINGS</p>
+                <h2>Some things I <span>want you to know.</span></h2>
+                <p>Not grand promises. Just honest thoughts.</p>
+            </div>
+
+            <div class="message-grid">
+                <article class="message-card">
+                    <span class="card-icon">✦</span>
+                    <h3>You Matter</h3>
+                    <p>Your feelings, thoughts, and happiness deserve to be heard and respected.</p>
+                </article>
+
+                <article class="message-card">
+                    <span class="card-icon">♡</span>
+                    <h3>Honesty Matters</h3>
+                    <p>I want to communicate clearly instead of leaving things confusing or unsaid.</p>
+                </article>
+
+                <article class="message-card">
+                    <span class="card-icon">☾</span>
+                    <h3>No Pressure</h3>
+                    <p>You deserve the time and space to understand what you truly feel.</p>
+                </article>
+            </div>
+
+            <button class="primary-btn" id="surpriseBtn">
+                OPEN YOUR GIFT <span>✧</span>
+            </button>
+        </section>
+
+        <!-- GIFT -->
+        <section class="section gift-section hidden" id="gift">
+            <div class="section-heading">
+                <p class="eyebrow">A LITTLE SURPRISE</p>
+                <h2>Something small, <span>just for you.</span></h2>
+                <p>There is a little gift waiting. Open it whenever you're ready.</p>
+            </div>
+
+            <button class="gift-box" id="giftBoxBtn" aria-label="Open the gift">
+                <span class="gift-lid"></span>
+                <span class="gift-bow"></span>
+                <span class="gift-ribbon"></span>
+                <span class="gift-base"></span>
+            </button>
+
+            <p class="gift-hint" id="giftHint">Tap the gift box</p>
+
+            <div class="gift-message hidden" id="giftMessage">
+                <span class="gift-sparkle">✧</span>
+                <h3>Your gift is a little reminder...</h3>
+                <p>
+                    You deserve kindness, honesty, happiness, and all the good things
+                    life has to offer. Never forget how valuable you are.
+                </p>
+                <button class="primary-btn" id="secretLetterBtn">
+                    READ YOUR SECRET LETTER <span>♡</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SECRET LETTER -->
+        <section class="section secret-letter-section hidden" id="secretLetter">
+            <div class="section-heading">
+                <p class="eyebrow">JUST A FEW MORE WORDS</p>
+                <h2>A secret letter <span>for you.</span></h2>
+                <p>Some feelings are easier to write than to say.</p>
+            </div>
+
+            <div class="secret-envelope">
+                <div class="secret-seal">V</div>
+                <p class="secret-envelope-label">A little poetry, from my heart</p>
+
+                <button class="primary-btn" id="readSecretBtn">
+                    OPEN THE LETTER <span>✉</span>
+                </button>
+            </div>
+
+            <article class="secret-note hidden" id="secretNote">
+                <p class="letter-date">A FEW LINES FOR YOU</p>
+                <h3>Dear Vidhi,</h3>
+
+                <div class="shayari">
+                    <p>
+                        कुछ बातें लफ़्ज़ों में कहना आसान नहीं होता,<br>
+                        हर एहसास को समझाना आसान नहीं होता।
+                    </p>
+                    <p>
+                        कभी ख़ामोशी भी बहुत कुछ कह जाती है,<br>
+                        और कभी एक छोटी-सी बात दिल में रह जाती है।
+                    </p>
+                    <p>
+                        अगर कभी मेरी वजह से उदासी आई हो,<br>
+                        तो माफ़ करना, मेरी बातों में सच्चाई कम पड़ गई हो।
+                    </p>
+                    <p>
+                        ना कोई वादा जो तुम्हें मजबूर करे,<br>
+                        ना कोई उम्मीद जो तुम्हें दूर करे।
+                    </p>
+                    <p>
+                        बस इतनी-सी ख़्वाहिश है, तुम हमेशा मुस्कुराती रहो,<br>
+                        अपनी हर छोटी-बड़ी खुशी के साथ आगे बढ़ती रहो।
+                    </p>
+                </div>
+
+                <p class="secret-closing">
+                    You deserve honesty, respect, and happiness — always.
+                </p>
+                <p class="letter-signature">With respect and care,<br><span>From my heart. ❤️</span></p>
+
+                <button class="primary-btn next-btn" id="wishSectionBtn">
+                    ONE LITTLE WISH <span>✧</span>
+                </button>
+            </article>
+        </section>
+
+        <!-- WISH -->
+        <section class="section wish-section hidden" id="wishSection">
+            <div class="section-heading">
+                <p class="eyebrow">A WISH FOR YOU</p>
+                <h2>Close your eyes <span>and make a wish.</span></h2>
+                <p>Or simply enjoy this little moment.</p>
+            </div>
+
+            <button class="wish-star" id="wishBtn" aria-label="Reveal the wish">✦</button>
+            <p class="wish-hint">Tap the star</p>
+
+            <div class="wish-message hidden" id="wishMessage">
+                <h3>My wish for you</h3>
+                <p>
+                    May your days be filled with peace, your heart with happiness,
+                    and your journey with beautiful opportunities.
+                    You deserve a life full of reasons to smile.
+                </p>
+                <button class="primary-btn" id="musicSectionBtn">
+                    A LITTLE MUSIC <span>♫</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- MUSIC -->
+        <section class="section music-section hidden" id="musicSection">
+            <div class="section-heading">
+                <p class="eyebrow">A MOMENT TO ENJOY</p>
+                <h2>A little music, <span>a little peace.</span></h2>
+                <p>Play the music whenever you feel like listening.</p>
+            </div>
+
+            <div class="music-player">
+                <div class="music-cover">
+                    <div class="music-disc">
+                        <span>✦</span>
+                    </div>
+                </div>
+
+                <p class="music-title">A Little Melody</p>
+                <p class="music-subtitle">A peaceful moment for you</p>
+
+                <audio id="backgroundMusic" loop preload="none">
+                    <source src="assets/music/mann-mera.mp3" type="audio/mpeg">
+                    Your browser does not support audio playback.
+                </audio>
+
+                <button class="music-play-btn" id="playMusicBtn">
+                    <span id="musicIcon">▶</span>
+                    <span id="musicText">PLAY MUSIC</span>
+                </button>
+
+                <p class="music-status" id="musicStatus">Music is paused.</p>
+            </div>
+
+            <button class="primary-btn next-btn" id="finalSectionBtn">
+                ONE LAST THING <span>♡</span>
+            </button>
+        </section>
+
+        <!-- FINAL QUESTION -->
+        <section class="section final-section hidden" id="final">
+            <div class="final-content">
+                <p class="eyebrow">BEFORE YOU GO</p>
+                <div class="final-heart">♡</div>
+                <h2>Would you like to <span>give us a chance?</span></h2>
+
+                <p class="final-description">
+                    I would like to be honest about my feelings and see where things
+                    could go, if you feel the same. Whatever your answer is,
+                    I will respect it.
+                </p>
+
+                <div class="final-buttons">
+                    <button class="primary-btn" id="yesBtn">YES, LET'S TRY <span>♡</span></button>
+                    <button class="secondary-btn" id="talkBtn">I NEED SOME TIME</button>
+                </div>
+
+                <div class="response-message hidden" id="responseMessage"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made with care <span>♡</span> — A Little Surprise</p>
+    </footer>
+
+</body>
+
+</html>
